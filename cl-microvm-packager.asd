@@ -1,7 +1,7 @@
 (defsystem "cl-microvm-packager"
   :version "0.1.1"
   :description "Pack a project .asd and its GHCR closure into a cl-microvm image."
-  :author "egao1980"
+  :author "Nikolai Matiushev"
   :license "MIT"
   :depends-on ("cl-repository-client"
                (:version "process-protocol" "0.4.2")
