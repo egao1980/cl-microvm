@@ -13,7 +13,7 @@
   :in-order-to ((test-op (test-op "cl-microvm-packager/tests"))))
 
 (defsystem "cl-microvm-packager/tests"
-  :depends-on ("cl-microvm-packager" (:version "process-protocol" "0.4.2") "rove")
+  :depends-on ("cl-microvm-packager" (:version "process-protocol" "0.4.2") (:version "rove" "0.15.1") (:version "rove-fixtures" "0.1.2"))
   :pathname "tests"
   :components ((:file "emit-test"))
   :perform (test-op (op c)
